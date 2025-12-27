@@ -30,17 +30,17 @@
             {{ form_start(form, {'attr': {'method': 'post'}}) }}
                 <div class="mb-3">
                     {{ form_label(form.quantity) }}
-                    {{ form_widget(form.quantity, {'attr': {'class': 'form-control '}}) }}
+                    {{ form_widget(form.quantity)}}
                     {{ form_errors(form.quantity) }}
                 </div>
 
                 <div class="mb-3">
                     {{ form_label(form.color) }}
-                    {{ form_widget(form.color, {'attr': {'class': 'form-control '}}) }}
+                    {{ form_widget(form.color)}}
                     {{ form_errors(form.color) }}
                 </div>
 
-                {{ form_widget(form.submit, {'attr': {'class': 'btn btn-primary'}}) }}
+                {{ form_widget(form.submit) }}
             {{ form_end(form) }}
         </div>
     </div>

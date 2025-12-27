@@ -21,6 +21,7 @@ class OrderType extends AbstractType
                 "attr" => [
                     "min" => 1,
                     "max" => 10,
+                    "class" => "form-field-small",
                 ],
                 "data" => 1, //??
             ])
@@ -30,6 +31,9 @@ class OrderType extends AbstractType
                     "Matte Black" => "black",
                     "Pearl White" => "white",
                     "Silver" => "silver",
+                ],
+                "attr" => [
+                    "class" => "form-field-small",
                 ],
             ])
             ->add("submit", SubmitType::class, [
